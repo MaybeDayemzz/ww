@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Annie ♡</title>
+  <meta name="description" content="A little pink corner made for Annie — my bestie, my favorite person, and a memory I never want to forget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="logo" href="#home">A<span>♡</span></a>
+    <div class="nav-links">
+      <a href="#story">Our Story</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#letter">Letter</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">a tiny website for a very special person</p>
+        <h1>For <span>Annie</span> ♡</h1>
+        <p class="hero-text">
+          We may have met only once, but somehow that one meeting became
+          one of those memories that just stays with me.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#letter">Read my little letter</a>
+          <a class="btn ghost" href="#gallery">See our memories</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="polaroid">
+          <img src="images/annie-2.webp" alt="Annie" />
+          <p>my favorite bestie ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-label">01 — OUR STORY</div>
+      <div class="story-grid">
+        <div>
+          <h2>One meeting.<br><span>A whole lot of love.</span></h2>
+        </div>
+        <div class="story-text">
+          <p>
+            Sometimes you don't need years of memories for someone to become
+            important. Sometimes one meeting is enough to make a person
+            unforgettable.
+          </p>
+          <p>
+            Annie, you're genuinely one of those people I feel lucky to know.
+            This little website is just a cute way of saying: you're
+            appreciated, you're remembered, and you're my bestie forever. ♡
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="quote-mark">“</div>
+      <p>Some people become special<br>without even trying.</p>
+      <small>— for Annie ♡</small>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-label">02 — LITTLE MOMENTS</div>
+      <div class="gallery-head">
+        <h2>Pretty memories ✿</h2>
+        <p>Three pictures, one very special bestie.</p>
+      </div>
+      <div class="photos">
+        <figure class="photo tall">
+          <img src="images/annie-1.jpeg" alt="Annie memory 1" loading="lazy">
+          <figcaption>♡ a sweet memory</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/annie-2.webp" alt="Annie memory 2" loading="lazy">
+          <figcaption>♡ just Annie being Annie</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/annie-3.webp" alt="Annie memory 3" loading="lazy">
+          <figcaption>♡ forever a favorite</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="letter section" id="letter">
+      <div class="letter-paper">
+        <div class="section-label">03 — A LITTLE LETTER</div>
+        <h2>Dear Annie, ♡</h2>
+        <p>
+          I don't even know how to explain it properly, but I'm really glad
+          our paths crossed. We met one time, yet you became someone I care
+          about so much.
+        </p>
+        <p>
+          Thank you for being you. I hope we get a million more memories,
+          random laughs, silly conversations, and moments that we'll look
+          back on someday and smile about.
+        </p>
+        <p>
+          This website is small, but the message behind it is simple:
+          <strong>you're important to me, bestie.</strong> ♡
+        </p>
+        <p class="signature">— always your bestie, <span>♡</span></p>
+      </div>
+    </section>
+
+    <section class="final-note">
+      <div class="sparkle">✦</div>
+      <h2>Here's to more memories.</h2>
+      <p>One meeting was only the beginning. ♡</p>
+    </section>
+  </main>
+
+  <footer>
+    made with ♡ for Annie
+  </footer>
+
+  <script>
+    const hearts = document.querySelector('.hearts');
+    const symbols = ['♡', '♥', '✦', '·'];
+    for (let i = 0; i < 24; i++) {
+      const s = document.createElement('span');
+      s.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      s.style.left = Math.random() * 100 + '%';
+      s.style.animationDelay = Math.random() * 9 + 's';
+      s.style.animationDuration = (7 + Math.random() * 7) + 's';
+      s.style.fontSize = (10 + Math.random() * 16) + 'px';
+      hearts.appendChild(s);
+    }
+  </script>
+</body>
+</html>
